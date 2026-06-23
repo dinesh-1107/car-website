@@ -1,1 +1,1 @@
-AWS EC2 Git Practice
+Learning Git from AWS EC2
